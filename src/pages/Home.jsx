@@ -1,4 +1,3 @@
-import portada from "../assets/portada.png";
 import { useNavigate } from "react-router-dom";
 
 function Home() {
@@ -7,7 +6,7 @@ function Home() {
   return (
     <div style={{ maxWidth: "900px", margin: "0 auto", padding: "30px 20px" }}>
       <img
-        src={portada}
+        src="/portada.png"
         alt="Portada Matematicas"
         style={{
           width: "100%",
